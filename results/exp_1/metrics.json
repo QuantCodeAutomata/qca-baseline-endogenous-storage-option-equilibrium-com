@@ -1,0 +1,27 @@
+{
+  "x_star": 0.16,
+  "y_star": 0.04,
+  "p_star_over_b": 0.96,
+  "f_at_y1": 0.15049033540629067,
+  "normalized_premium_at_y1": 0.7524516770314533,
+  "outer_iters": 17,
+  "final_residual": 5.039801909134667e-11,
+  "converged": true,
+  "xi_minus": -0.263858403911275,
+  "all_diagnostics_ok": true,
+  "estimated_lipschitz": 0.050000000000000044,
+  "timestamp": "2026-09-25T08:47:02.054723",
+  "params": {
+    "a": 0.05,
+    "b": 0.2,
+    "r": 0.05,
+    "delta": 0.15,
+    "m": 0.0,
+    "sigma": 0.25
+  },
+  "grid": {
+    "n_nodes": 201,
+    "X_max": 16.0,
+    "dx": 0.08
+  }
+}

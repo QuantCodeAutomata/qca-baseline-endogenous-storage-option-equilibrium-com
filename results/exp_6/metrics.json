@@ -1,0 +1,70 @@
+{
+  "validation_table": [
+    {
+      "x0": 0.5,
+      "y0": 0.125,
+      "fd_value": 0.18211822320392623,
+      "mc_value": 0.18007049620767349,
+      "mc_se": 3.914569465452165e-05,
+      "mc_ci_lo": 0.17999377064615063,
+      "mc_ci_hi": 0.18014722176919634,
+      "abs_diff": 0.0020477269962527467,
+      "censored_frac": 0.0,
+      "n_paths": 5000,
+      "dt": 0.05,
+      "seed": 42
+    },
+    {
+      "x0": 1.0,
+      "y0": 0.25,
+      "fd_value": 0.17383743465163792,
+      "mc_value": 0.1714303053897985,
+      "mc_se": 5.685297439152594e-05,
+      "mc_ci_lo": 0.17131887355999112,
+      "mc_ci_hi": 0.1715417372196059,
+      "abs_diff": 0.002407129261839419,
+      "censored_frac": 0.0,
+      "n_paths": 5000,
+      "dt": 0.05,
+      "seed": 43
+    },
+    {
+      "x0": 4.0,
+      "y0": 1.0,
+      "fd_value": 0.15049033540629067,
+      "mc_value": 0.1482845832462589,
+      "mc_se": 0.00011131363090286714,
+      "mc_ci_lo": 0.14806640852968928,
+      "mc_ci_hi": 0.14850275796282852,
+      "abs_diff": 0.002205752160031771,
+      "censored_frac": 0.0,
+      "n_paths": 5000,
+      "dt": 0.05,
+      "seed": 44
+    },
+    {
+      "x0": 8.0,
+      "y0": 2.0,
+      "fd_value": 0.13621051747241342,
+      "mc_value": 0.1342102487367066,
+      "mc_se": 0.00013812117147819962,
+      "mc_ci_lo": 0.1339395312406093,
+      "mc_ci_hi": 0.13448096623280387,
+      "abs_diff": 0.0020002687357068283,
+      "censored_frac": 0.0,
+      "n_paths": 5000,
+      "dt": 0.05,
+      "seed": 45
+    }
+  ],
+  "x_star": 0.16,
+  "p_star": 0.192,
+  "mc_settings": {
+    "n_paths": 5000,
+    "dt": 0.05,
+    "T_max": 60.0
+  },
+  "simulation_method": "log-Euler for X_t = X_t*exp((mu_f/X_t - 0.5*sig^2)*dt + sig*sqrt(dt)*Z)",
+  "beyond_X_max": "power-law continuation f(x) ~ f(X_max)*(x/X_max)^xi_minus",
+  "crossing_convention": "first discrete time n*dt such that X_n <= x*"
+}

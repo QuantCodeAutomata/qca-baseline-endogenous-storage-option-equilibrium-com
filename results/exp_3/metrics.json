@@ -1,0 +1,16 @@
+{
+  "at_y2": {
+    "f_large_robin": 0.13564139118284105,
+    "f_small_robin": 0.1343419647919075,
+    "f_small_dirichlet": 0.0,
+    "err_robin": 0.0012994263909335557,
+    "err_dirichlet": 0.13564139118284105
+  },
+  "linf_error_robin": 0.0012994263909335557,
+  "linf_error_dirichlet": 0.13564139118284105,
+  "outer_iters": {
+    "large_robin": 14,
+    "small_robin": 14,
+    "small_dirichlet": 17
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "convergence_table": [
+    {
+      "grid_points": 201,
+      "delta_x": 0.08,
+      "L_inf_error": 0.0007127812194598349,
+      "EOC": NaN,
+      "x_star": 0.16,
+      "y_star": 0.04,
+      "p_star_over_b": 0.96,
+      "outer_iters": 17,
+      "final_residual": 5.039801909134667e-11
+    },
+    {
+      "grid_points": 401,
+      "delta_x": 0.04,
+      "L_inf_error": 0.0003045236756195058,
+      "EOC": 1.226904928028337,
+      "x_star": 0.16,
+      "y_star": 0.04,
+      "p_star_over_b": 0.96,
+      "outer_iters": 15,
+      "final_residual": 5.899780664009313e-11
+    },
+    {
+      "grid_points": 801,
+      "delta_x": 0.02,
+      "L_inf_error": 0.00010062799876145445,
+      "EOC": 1.597522619982566,
+      "x_star": 0.18,
+      "y_star": 0.04499999999999999,
+      "p_star_over_b": 0.955,
+      "outer_iters": 14,
+      "final_residual": 6.081740666630253e-11
+    },
+    {
+      "grid_points": 1601,
+      "delta_x": 0.01,
+      "L_inf_error": 0.0,
+      "EOC": NaN,
+      "x_star": 0.18,
+      "y_star": 0.04499999999999999,
+      "p_star_over_b": 0.955,
+      "outer_iters": 14,
+      "final_residual": 3.2279678929825195e-11
+    }
+  ],
+  "note": "1601-point solution used as reference; errors are L-inf on nested common nodes"
+}

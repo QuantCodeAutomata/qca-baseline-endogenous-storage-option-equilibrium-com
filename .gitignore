@@ -1,0 +1,41 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+*.egg
+
+# pytest cache
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Editor directories
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and environment
+.env
+*.env
+
+# Raw market data fetched from APIs (never commit these)
+data/raw/
+data/*.csv
+data/*.parquet
+data/*.json
+# (data/.gitkeep and explicitly-produced result files are committed)

@@ -1,0 +1,85 @@
+{
+  "ab_pairs": [
+    [
+      0.025,
+      0.1
+    ],
+    [
+      0.05,
+      0.2
+    ],
+    [
+      0.075,
+      0.3
+    ],
+    [
+      0.1,
+      0.4
+    ]
+  ],
+  "note": "Pairs chosen with constant b/a=4 to maximize normalized collapse",
+  "metrics_table": [
+    {
+      "a": 0.025,
+      "b": 0.1,
+      "b_over_a": 4.0,
+      "X_max": 16.0,
+      "y_star": 0.04,
+      "p_star_over_b": 0.96,
+      "outer_iters": 16,
+      "converged": true
+    },
+    {
+      "a": 0.05,
+      "b": 0.2,
+      "b_over_a": 4.0,
+      "X_max": 16.0,
+      "y_star": 0.04,
+      "p_star_over_b": 0.96,
+      "outer_iters": 17,
+      "converged": true
+    },
+    {
+      "a": 0.075,
+      "b": 0.3,
+      "b_over_a": 4.0,
+      "X_max": 16.0,
+      "y_star": 0.04,
+      "p_star_over_b": 0.96,
+      "outer_iters": 17,
+      "converged": true
+    },
+    {
+      "a": 0.1,
+      "b": 0.4,
+      "b_over_a": 4.0,
+      "X_max": 16.0,
+      "y_star": 0.04,
+      "p_star_over_b": 0.96,
+      "outer_iters": 18,
+      "converged": true
+    }
+  ],
+  "collapse_deviations": [
+    {
+      "pair": "a=0.025, b=0.1",
+      "max_dev_f_from_ref": 0.0,
+      "max_dev_prem_from_ref": 0.0
+    },
+    {
+      "pair": "a=0.05, b=0.2",
+      "max_dev_f_from_ref": 2.5199009545673334e-10,
+      "max_dev_prem_from_ref": 2.5199009545673334e-10
+    },
+    {
+      "pair": "a=0.075, b=0.3",
+      "max_dev_f_from_ref": 2.5197943731569694e-10,
+      "max_dev_prem_from_ref": 2.5197943731569694e-10
+    },
+    {
+      "pair": "a=0.1, b=0.4",
+      "max_dev_f_from_ref": 1.879779665259207e-10,
+      "max_dev_prem_from_ref": 1.879779665259207e-10
+    }
+  ]
+}
